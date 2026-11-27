@@ -2,7 +2,7 @@
 
 브라우저 내부(Client-side 100%)에서 동작하는 정밀 블러 및 픽셀 모자이크 편집 도구입니다. 서버로 사진이 전송되지 않아 개인정보가 포함된 이미지를 안전하게 편집할 수 있습니다.
 
-- **배포 주소**: [https://jhs-blurify.web.app](https://jhs-blurify.web.app)
+- **배포 주소**: [https://blurify-jhs.web.app](https://blurify-jhs.web.app)
 
 ## 주요 기능
 
@@ -21,9 +21,9 @@ npm run lint            # TypeScript 타입 검사
 npm test                # 엔진 단위 테스트 실행
 npm run build           # 프로덕션 정적 빌드 (dist/)
 npm run preview:deploy  # Firebase Hosting 프리뷰 채널 배포 (7일 만료)
-npm run deploy          # Firebase Hosting 프로덕션 배포 (jhs-blurify)
+npm run deploy          # Firebase Hosting 프로덕션 배포 (blurify-jhs)
 ```
 
-## Firebase Hosting 자동 배포 (`jhs-blurify.web.app`)
+## Firebase Hosting 자동 배포 (`blurify-jhs.web.app`)
 
-`main` 브랜치에 변경사항이 푸시되면 `.github/workflows/deploy.yml` GitHub Actions 워크플로가 타입 검사, 단위 테스트, 정적 빌드를 거쳐 Firebase Hosting(`github-jhs` 프로젝트의 `jhs-blurify` 사이트)에 자동 배포합니다.
+`main` 브랜치에 변경사항이 푸시되면 `.github/workflows/deploy.yml` GitHub Actions 워크플로가 타입 검사, 단위 테스트, 정적 빌드를 거쳐 Firebase Hosting(`github-jhs` 프로젝트의 `blurify-jhs` 사이트)에 자동 배포합니다.

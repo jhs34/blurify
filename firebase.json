@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "site": "jhs-blurify",
+    "site": "blurify-jhs",
     "public": "dist",
     "ignore": [
       "firebase.json",

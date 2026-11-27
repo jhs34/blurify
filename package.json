@@ -2,7 +2,7 @@
   "name": "blurify",
   "private": true,
   "version": "1.0.0",
-  "homepage": "https://jhs-blurify.web.app",
+  "homepage": "https://blurify-jhs.web.app",
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
@@ -12,7 +12,7 @@
     "lint": "tsc --noEmit",
     "test": "tsx --test 'src/**/*.test.ts'",
     "deploy": "npm run build && firebase deploy --only hosting",
-    "preview:deploy": "npm run build && firebase hosting:channel:deploy preview --only jhs-blurify --expires 7d --no-authorized-domains"
+    "preview:deploy": "npm run build && firebase hosting:channel:deploy preview --only blurify-jhs --expires 7d --no-authorized-domains"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
